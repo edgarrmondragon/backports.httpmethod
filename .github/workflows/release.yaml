@@ -48,7 +48,7 @@ jobs:
     - uses: actions/setup-python@v7.1.0
       with:
         python-version: 3.x
-    - uses: astral-sh/setup-uv@v10.3.3
+    - uses: astral-sh/setup-uv@v10.4.2
     - name: Lint and type check
       run: |
         uvx tox -m lint
@@ -103,7 +103,7 @@ jobs:
       with:
         python-version: ${{ matrix.python-version }}
         allow-prereleases: true
-    - uses: astral-sh/setup-uv@v10.3.3
+    - uses: astral-sh/setup-uv@v10.4.2
     # Run the latest tox on a modern interpreter, independent of the matrix Python
     # (otherwise uv resolves an old tox on 3.8/3.9). tox-uv creates the test env
     # with `uv venv`, which still supports Python 3.7 (virtualenv does not).
