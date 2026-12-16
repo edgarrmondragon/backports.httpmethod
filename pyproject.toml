@@ -60,11 +60,11 @@ dev = [
   { include-group = "typing" },
 ]
 lint = [
-  "pyproject-fmt~=2.30.1",
-  "ruff~=0.16.10",
+  "pyproject-fmt~=2.31.6",
+  "ruff~=0.17.7",
 ]
 typing = [
-  "mypy~=2.4.0",
+  "mypy~=2.5",
 ]
 
 [tool.hatch.version]
@@ -76,7 +76,7 @@ packages = [
 ]
 
 [tool.ruff]
-required-version = ">=0.16"
+required-version = ">=0.17"
 line-length = 120
 preview = true
 [tool.ruff.lint]
